@@ -1,0 +1,4 @@
+# SQLite connection methods:
+# Python: sqlite3.connect('myapp.db')
+# Connection string: sqlite:////tmp/kavia/workspace/code-generation/dashboard-task-management-system-661-672/postgresql_database/myapp.db
+# File path: /tmp/kavia/workspace/code-generation/dashboard-task-management-system-661-672/postgresql_database/myapp.db
